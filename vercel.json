@@ -1,0 +1,15 @@
+{
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        { "key": "Strict-Transport-Security", "value": "max-age=31536000; includeSubDomains" },
+        { "key": "X-Frame-Options", "value": "SAMEORIGIN" },
+        { "key": "X-Content-Type-Options", "value": "nosniff" },
+        { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" },
+        { "key": "Permissions-Policy", "value": "accelerometer=(), autoplay=(self \"https://stasi.nodecat.ch\"), camera=(), clipboard-write=(self \"https://stasi.nodecat.ch\"), encrypted-media=(self \"https://stasi.nodecat.ch\"), fullscreen=(self \"https://stasi.nodecat.ch\"), geolocation=(), gyroscope=(), magnetometer=(), microphone=(), midi=(), payment=(), picture-in-picture=(self \"https://stasi.nodecat.ch\"), usb=()" },
+        { "key": "Content-Security-Policy", "value": "default-src 'none'; frame-src https://stasi.nodecat.ch; img-src https://stasi.nodecat.ch data:; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'; frame-ancestors 'self'" }
+      ]
+    }
+  ]
+}

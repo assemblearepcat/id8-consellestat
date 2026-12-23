@@ -1,0 +1,7 @@
+/*
+  Strict-Transport-Security: max-age=31536000; includeSubDomains
+  X-Frame-Options: SAMEORIGIN
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: accelerometer=(), autoplay=(self "https://stasi.nodecat.ch"), camera=(), clipboard-write=(self "https://stasi.nodecat.ch"), encrypted-media=(self "https://stasi.nodecat.ch"), fullscreen=(self "https://stasi.nodecat.ch"), geolocation=(), gyroscope=(), magnetometer=(), microphone=(), midi=(), payment=(), picture-in-picture=(self "https://stasi.nodecat.ch"), usb=()
+  Content-Security-Policy: default-src 'none'; frame-src https://stasi.nodecat.ch; img-src https://stasi.nodecat.ch data:; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'; frame-ancestors 'self'

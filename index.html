@@ -5,6 +5,13 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow">
 <meta name="theme-color" content="#04060a">
+<!-- Capçaleres de seguretat. GitHub Pages no permet capçaleres HTTP pròpies:
+     aquí hi ha la part que es pot aplicar amb <meta>. La resta
+     (HSTS, X-Frame-Options, Referrer-Policy, Permissions-Policy i
+     frame-ancestors) ha d'anar al proxy (Cloudflare). Vegeu SEGURETAT.md. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; frame-src https://stasi.nodecat.ch; img-src https://stasi.nodecat.ch data:; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta http-equiv="X-Content-Type-Options" content="nosniff">
 <title>STASI | Serveis Telemàtics d'Anàlisi i Seguretat de la Informació</title>
 <link rel="icon" type="image/webp" href="https://stasi.nodecat.ch/stasi-emblem.webp">
 <style>
